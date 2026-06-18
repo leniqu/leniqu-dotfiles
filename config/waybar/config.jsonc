@@ -1,0 +1,40 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 28,
+    
+    "modules-left": ["hyprland/workspaces", "hyprland/window"],
+    "modules-center": ["clock"],
+    // Переместили иконку в самый правый край, после трея
+    "modules-right": ["tray", "custom/gentoo"],
+
+    "custom/gentoo": {
+        "format": "",
+        "on-click": "~/.config/rofi/powermenu.sh",
+        "tooltip": false
+    },
+
+    "hyprland/workspaces": {
+        "disable-scroll": true,
+        "all-outputs": true,
+        "format": "{name}"
+    },
+
+    "hyprland/window": {
+        "format": " {class}", 
+        "separate-outputs": true,
+        "rewrite": {
+            "": "desktop"
+        }
+    },
+
+        "clock": {
+        "interval": 1,
+        "format": "{:%H:%M:%S}"
+    },
+
+    "tray": {
+        "icon-size": 16,
+        "spacing": 6
+    }
+}

@@ -1,0 +1,102 @@
+configuration {
+    modi: "drun";
+    show-icons: true;
+    drun-display-format: "{icon} {name}";
+    font: "Rubik 18";
+    
+    disable-history: false;
+    sort: true;
+    sorting-method: "levenshtein";
+}
+
+@theme "/dev/null"
+
+* {
+    background-color: transparent;
+    text-color: #ffffff;
+    margin: 0px;
+    padding: 0px;
+}
+
+/* Главное окно (УБРАЛИ HEIGHT, теперь оно обрезается четко по контенту) */
+window {
+    background-color: #000000;
+    border: 0px;
+    width: 500px;
+    location: center;
+    anchor: center;
+}
+
+mainbox {
+    padding: 20px;
+    children: [ inputbar, listview ];
+}
+
+/* Поле ввода текста (Поиск) */
+inputbar {
+    background-color: #111111;
+    border: 1px;
+    border-color: rgba(255, 255, 255, 0.1);
+    padding: 10px;
+    margin: 0px 0px 15px 0px;
+    children: [ entry ]; 
+}
+
+entry {
+    text-color: #ffffff;
+    placeholder: " Search...";
+    placeholder-color: #555555;
+}
+
+/* Список приложений (Динамическая высота) */
+listview {
+    columns: 1;
+    lines: 6; /* Максимум 6 приложений на экране, если результатов меньше — окно сожмется еще сильнее */
+    fixed-height: false; /* Выключаем жесткую фиксацию, убираем пустоту */
+    cycle: true;
+    scrollbar: false;
+}
+
+/* Элементы списка приложений */
+element {
+    padding: 10px;
+    margin: 0px 0px 5px 0px;
+    border: 1px;
+    border-color: transparent; 
+}
+
+element-icon {
+    size: 32px;
+    margin: 0px 15px 0px 0px;
+}
+
+element-text {
+    font-weight: bold;
+    vertical-align: 0.5;
+    text-color: #ffffff;
+}
+
+element normal.normal {
+    background-color: transparent;
+    text-color: #ffffff;
+}
+
+element alternate.normal {
+    background-color: transparent;
+    text-color: #ffffff;
+}
+
+/* Тонкая полупрозрачная белая обводка активного пункта */
+element selected.normal {
+    background-color: transparent;
+    border: 1px;
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+element selected.normal element-text {
+    text-color: #ffffff;
+}
+
+element selected.normal element-icon {
+    background-color: transparent;
+}

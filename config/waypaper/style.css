@@ -1,0 +1,72 @@
+/* Главное окно: глубокий темный полупрозрачный фон */
+window {
+    background-color: rgba(10, 10, 10, 1);
+    border-radius: 0px;
+}
+
+/* Полностью схлопываем верхний и нижний тулбары через обнуление содержимого */
+#top_box, #bottom_box {
+    margin: 0px;
+    padding: 0px;
+    border: none;
+    font-size: 0px;
+}
+
+/* Обнуляем внутренние кнопки и текстовые поля в скрытых панелях */
+#top_box *, #bottom_box * {
+    margin: 0px;
+    padding: 0px;
+    border: none;
+    font-size: 0px;
+    background: transparent;
+}
+
+/* Контейнер для сетки обоев */
+scrolledwindow {
+    background: transparent;
+    border-radius: 0px;
+}
+
+/* Сама сетка обоев */
+flowbox {
+    border-radius: 0px;
+}
+
+/* Карточки с обоями: строго квадратные, без закруглений */
+flowboxchild {
+    padding: 2px;
+    margin: 3px;
+    background-color: #000000;
+    border-radius: 0px; 
+    border: 1px solid #222222; 
+}
+
+/* Жёстко убираем закругления с самих картинок внутри карточек без !important */
+flowboxchild image, flowboxchild picture, flowboxchild widget {
+    border-radius: 0px;
+}
+
+/* Ховер при наведении мыши */
+flowboxchild:hover {
+    background-color: #111111;
+    border: 1px solid #444444;
+}
+
+/* Выбранная картинка: белая квадратная обводка под твой Waybar */
+flowboxchild:selected {
+    background-color: #222222;
+    border: 1px solid #ffffff;
+}
+
+/* Настройка ползунка (скроллбара) */
+scrollbar {
+    background: #000000;
+    border-radius: 0px;
+}
+scrollbar slider {
+    background: #333333;
+    border-radius: 0px;
+}
+scrollbar slider:hover {
+    background: #555555;
+}

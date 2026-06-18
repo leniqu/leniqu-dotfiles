@@ -1,0 +1,85 @@
+/* Базовый шрифт Rubik для всей панели */
+* {
+    font-family: "Rubik", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    border: none;
+    border-radius: 0;
+    padding: 0;
+    margin: 0;
+}
+
+/* Полупрозрачная черная полоса с увеличенной высотой */
+window#waybar {
+    background-color: rgba(0, 0, 0, 1); /* 65% прозрачности (0.0 — невидимый, 1.0 — плотный черный) */
+    color: #ffffff;
+    padding-top: 4px;    /* Сделали бар чуть-чуть больше сверху */
+    padding-bottom: 4px; /* Сделали бар чуть-чуть больше снизу */
+}
+
+/* Имя приложения */
+#window {
+    color: #ffffff;
+    padding-left: 12px;
+}
+
+/* Крупный шрифт для часов по центру */
+#clock {
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* Системный трей — фон прозрачный, чтобы работал блюр */
+#tray {
+    background-color: transparent;
+    padding-right: 8px;
+}
+
+/* --- Иконка Gentoo справа --- */
+#custom-gentoo {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 25px;
+    color: #ffffff;
+    background-color: transparent; /* Убран плотный черный фон */
+    padding-left: 8px;   /* Зазор между треем и иконкой */
+    padding-right: 20px; /* Отступ от самого правого края экрана */
+}
+
+/* --- Квадратные воркспейсы (Теги DWM) --- */
+#workspaces {
+    background-color: transparent; /* Убран плотный черный фон */
+    padding-left: 0px; /* Аккуратный отступ от левого края монитора */
+}
+
+#workspaces button {
+    color: #ffffff;
+    background-color: transparent; /* Убираем жесткий черный фон изнутри квадратов */
+    
+    min-width: 32px;  /* Было 28px -> увеличили ширину квадратов */
+    min-height: 32px; /* Было 28px -> увеличили высоту квадратов */
+    
+    margin: 0 2px;    /* Добавили небольшой зазор между кнопками */
+    padding: 0;
+    
+    border: 1px solid transparent; 
+}
+
+/* Выбранный квадрат — белая обводка и легкая подсветка */
+#workspaces button.active {
+    border: 1px solid #ffffff;
+    background-color: rgba(255, 255, 255, 0.1); 
+}
+
+/* Воркспейс с уведомлением — красная обводка */
+#workspaces button.urgent {
+    color: #ff0000;
+    border: 1px solid #ff0000;
+}
+
+/* Легкий ховер при наведении мыши */
+#workspaces button:hover {
+    box-shadow: none;
+    text-shadow: none;
+    background-color: rgba(255, 255, 255, 0.15);
+}

@@ -1,0 +1,6 @@
+# This file contains fish universal variable definitions.
+# VERSION: 3.0
+SETUVAR --export XDG_CURRENT_DESKTOP:Hyprland
+SETUVAR --export XDG_SESSION_TYPE:wayland
+SETUVAR __fish_initialized:4300
+SETUVAR fish_user_paths:/home/lenique/\x2elocal/bin\x1e/home/wh1tepearl/bin\x1e/home/wh1tepearl/\x2elocal/bin\x1e/home/wh1tepearl/\x2espicetify

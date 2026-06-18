@@ -1,0 +1,9 @@
+configuration {
+    modi: "drun";
+    show-icons: true;
+    drun-display-format: "{icon} {name}";
+    font: "Rubik 18";
+    disable-history: false;
+    sort: true;
+    sorting-method: "levenshtein";
+}
