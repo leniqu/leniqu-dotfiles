@@ -18,7 +18,7 @@
 
 ### 1. Склонируй репозиторий
 ```bash
-git clone https://github.com ~/dotfiles
+git clone https://github.com/leniqu/leniqu-dotfiles.git ~/dotfiles
 ```
 
 ### 2. Скопируй конфигурации в систему
